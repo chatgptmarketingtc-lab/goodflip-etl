@@ -267,6 +267,7 @@ function frappeOriginBucket(origin){
   if(o.includes('niva bupa')||o.includes('visitstar')||o.includes('star insurance')||o.includes('insurance')) return t;
   if(o.includes('glp')&&o.includes('landing')) return 'GLP Landing Page';
   if(o.includes('webpage')||o.includes('landing page')||o.includes('link_in_bio')) return 'Webpage Lead';
+  if(o.includes('sugar free')||o.includes('sugar-free')||o.includes('sugarfree')) return 'Sugar Free';
   return null;
 }
 function frappeLeadSource(source, origin){
